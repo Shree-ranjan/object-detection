@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Object Detection{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <h1 class="text-center mb-4">Object Detection Dashboard</h1>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-9">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h4>Live Camera Feed</h4>
+                <div>
+                    <button id="startCameraBtn" class="btn btn-success btn-sm">
+                        <i class="fas fa-video"></i> Start Camera
+                    </button>
+                    <button id="startDetectionBtn" class="btn btn-primary btn-sm" disabled>
+                        <i class="fas fa-play"></i> Start Detection
+                    </button>
+                    <button id="stopCameraBtn" class="btn btn-danger btn-sm" disabled>
+                        <i class="fas fa-stop"></i> Stop Camera
+                    </button>
+                    <button id="testAudioBtn" class="btn btn-info btn-sm">
+                        <i class="fas fa-volume-up"></i> Test Audio
+                    </button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div id="videoContainer" class="text-center">
+                    <img id="videoFeed" src="" alt="Camera feed will appear here" class="img-fluid" style="max-height: 500px;">
+                    <div id="loadingSpinner" class="spinner-border text-primary d-none" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p id="noFeedMessage" class="text-muted">Start the camera to begin</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-header">
+                <h4>Detection Stats</h4>
+            </div>
+            <div class="card-body">
+                <div id="detectionStats">
+                    <p class="text-muted">No detections yet</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mt-3">
+            <div class="card-header">
+                <h4>Detected Objects</h4>
+            </div>
+            <div class="card-body">
+                <div id="detectedObjects">
+                    <p class="text-muted">No objects detected</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h4>Detection History</h4>
+            </div>
+            <div class="card-body">
+                <div id="detectionHistory">
+                    <p class="text-muted">Detection history will appear here</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', path='/js/main.js') }}"></script>
+{% endblock %}

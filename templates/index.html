@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12 text-center">
+        <h1 class="display-4">Real-time Object Detection</h1>
+        <p class="lead">Detect objects in real-time using your camera</p>
+    </div>
+</div>
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h3>About this Project</h3>
+            </div>
+            <div class="card-body">
+                <p>This application uses computer vision and machine learning to detect objects in real-time from your camera feed.</p>
+                <p>Key features:</p>
+                <ul>
+                    <li>Real-time object detection using YOLOv8</li>
+                    <li>Live camera feed visualization</li>
+                    <li>Interactive dashboard with detection statistics</li>
+                    <li>Support for multiple object classes</li>
+                </ul>
+                <div class="d-grid gap-2">
+                    <a href="/dashboard" class="btn btn-primary btn-lg">
+                        <i class="fas fa-tachometer-alt"></i> Go to Dashboard
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h3>How to Use</h3>
+            </div>
+            <div class="card-body">
+                <ol>
+                    <li>Navigate to the Dashboard</li>
+                    <li>Click "Start Camera" to begin capturing video from your webcam</li>
+                    <li>Click "Start Detection" to enable object detection</li>
+                    <li>View real-time detections on the video feed</li>
+                    <li>Monitor detection statistics in the sidebar</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

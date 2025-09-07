@@ -1,0 +1,104 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+    font-weight: 500;
+}
+
+#videoFeed {
+    max-width: 100%;
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+}
+
+.btn-sm {
+    margin-left: 5px;
+}
+
+.detection-item {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.detection-item:last-child {
+    border-bottom: none;
+}
+
+.stats-card {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+}
+
+.stats-number {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.object-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    margin: 2px;
+    border-radius: 15px;
+    background-color: #e9ecef;
+    font-size: 0.8rem;
+}
+
+.highlight {
+    animation: highlight 1s;
+}
+
+@keyframes highlight {
+    0% { background-color: yellow; }
+    100% { background-color: transparent; }
+}
+
+#loadingSpinner {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Detection History Styles */
+.detection-history-item {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.9rem;
+}
+
+.detection-history-item:last-child {
+    border-bottom: none;
+}
+
+.history-time {
+    color: #6c757d;
+    font-size: 0.8rem;
+    margin-right: 10px;
+}
+
+.history-confidence {
+    background-color: #e9ecef;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    float: right;
+}
+
+#detectionHistory {
+    max-height: 400px;
+    overflow-y: auto;
+}
